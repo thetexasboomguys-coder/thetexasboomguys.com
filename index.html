@@ -73,17 +73,13 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      min-height: 44px;
-      padding: 10px 20px;
-      border: 1px solid #8ca4cf;
-      border-radius: 8px;
-      background: #142441;
-      color: #fff;
-      font-size: 16px;
-      font-weight: 700;
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
       text-decoration: none;
     }
-    .social-links a:hover { background: #243e68; }
+    .social-links svg { display: block; width: 48px; height: 48px; }
+    .social-links a:hover { filter: brightness(1.15); }
     .social-links a:focus-visible {
       outline: 3px solid #fff;
       outline-offset: 3px;
@@ -119,8 +115,29 @@
       <p>December 20–January 1</p>
       <p>Open daily: 10 a.m.–1 a.m.</p>
       <nav class="social-links" aria-label="Follow The Texas Boom Guys">
-        <a href="https://www.facebook.com/1439972705861640" target="_blank" rel="noopener noreferrer" aria-label="The Texas Boom Guys on Facebook (opens in a new tab)">Facebook</a>
-        <a href="https://www.instagram.com/thetexasboomguys/" target="_blank" rel="noopener noreferrer" aria-label="The Texas Boom Guys on Instagram (opens in a new tab)">Instagram</a>
+        <a href="https://www.facebook.com/1439972705861640" target="_blank" rel="noopener noreferrer" aria-label="The Texas Boom Guys on Facebook (opens in a new tab)" title="Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="12" fill="#0866ff"/>
+            <path fill="#fff" d="M13.6 24v-8.45h2.84l.43-3.3H13.6v-2.1c0-.96.27-1.61 1.64-1.61H17V5.59c-.3-.04-1.35-.13-2.57-.13-2.54 0-4.28 1.54-4.28 4.37v2.44H7.28v3.3h2.87V24z"/>
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/thetexasboomguys/" target="_blank" rel="noopener noreferrer" aria-label="The Texas Boom Guys on Instagram (opens in a new tab)" title="Instagram">
+          <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="instagram-gradient" x1="0" y1="1" x2="1" y2="0">
+                <stop offset="0" stop-color="#ffdc80"/>
+                <stop offset=".3" stop-color="#fcaf45"/>
+                <stop offset=".55" stop-color="#e1306c"/>
+                <stop offset=".8" stop-color="#c13584"/>
+                <stop offset="1" stop-color="#5851db"/>
+              </linearGradient>
+            </defs>
+            <rect width="48" height="48" rx="12" fill="url(#instagram-gradient)"/>
+            <rect x="10" y="10" width="28" height="28" rx="8" fill="none" stroke="#fff" stroke-width="3"/>
+            <circle cx="24" cy="24" r="7" fill="none" stroke="#fff" stroke-width="3"/>
+            <circle cx="33" cy="15" r="2" fill="#fff"/>
+          </svg>
+        </a>
       </nav>
     </section>
   </main>
