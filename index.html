@@ -29,8 +29,9 @@
       min-height: 100vh;
       min-height: 100dvh;
       display: flex;
+      flex-direction: column;
       justify-content: center;
-      align-items: flex-start;
+      align-items: center;
       background: #050b19;
     }
 
@@ -39,6 +40,23 @@
       width: 100%;
       height: auto;
       max-width: 1600px;
+    }
+
+    .location {
+      margin: 0;
+      padding: 24px 20px 32px;
+      color: #ffffff;
+      font-family: Arial, sans-serif;
+      font-size: clamp(18px, 2.5vw, 26px);
+      font-style: normal;
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    .location span {
+      display: block;
+      font-size: 0.85em;
+      color: #e5e7eb;
     }
 
     @media (min-width: 1100px) {
@@ -50,8 +68,8 @@
       .splash {
         width: auto;
         max-width: 100%;
-        max-height: calc(100vh - 36px);
-        max-height: calc(100dvh - 36px);
+        max-height: calc(100vh - 180px);
+        max-height: calc(100dvh - 180px);
         object-fit: contain;
       }
     }
@@ -73,6 +91,10 @@
       src="coming-soon.png"
       alt="The Texas Boom Guys — Coming Soon"
     >
+    <address class="location">
+      6841 North Fry Road, Katy, Texas 77449
+      <span>(next to the Valero gas station)</span>
+    </address>
   </main>
 </body>
 </html>
